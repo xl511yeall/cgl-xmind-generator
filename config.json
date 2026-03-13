@@ -1,0 +1,8 @@
+{
+  "name": "xmind-generator",
+  "version": "1.0.0",
+  "description": "使用官方 XMind SDK 生成思维导图文件",
+  "author": "OpenClaw",
+  "trigger": ["生成xmind", "创建思维导图", "xmind文件", "生成思维导图"],
+  "dependencies": []
+}

@@ -1,0 +1,7 @@
+{
+  "ownerId": "default",
+  "slug": "xmind-generator",
+  "version": "1.0.0",
+  "publishedAt": 1773456000000,
+  "trigger": ["生成xmind", "创建思维导图", "xmind文件", "组织架构图", "生成思维导图"]
+}
